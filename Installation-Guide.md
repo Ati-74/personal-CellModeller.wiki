@@ -35,3 +35,8 @@ CellModeller relies on the following libraries:
 - pyopencl
 - reportlab
 - matplotlib
+- vtk
+- pyabc
+- opencv-python
+- scikit-image
+- alphashape
