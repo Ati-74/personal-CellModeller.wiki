@@ -18,7 +18,7 @@ git clone https://github.com/Ati-74/personal-CellModeller.git
 ```
 
 ## Install CellModeller
-Navigate to the directory containing the cloned repository. Then, install TrackRefiner and its dependencies in editable mode using:
+Navigate to the directory containing the cloned repository. Then, install CellModeller and its dependencies in editable mode using:
 
 ```
 cd personal-CellModeller
